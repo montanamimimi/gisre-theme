@@ -1,7 +1,9 @@
 <?php 
 
 require_once( get_template_directory() . "/includes/helpers.php" );
-require_once( get_template_directory() . "/includes/search-route.php" );
+require get_template_directory() . '/includes/search.php';
+
+use GisreTheme\Search;
 
 class GisreTheme {
     private $version;
@@ -20,6 +22,7 @@ class GisreTheme {
         add_action( 'init', [ $this, 'settings'] );
         add_filter('rest_authentication_errors', [ $this, 'closeRestApi' ]);
         show_admin_bar(false);
+        Search::init();
     }
 
     public function gisreCustomRest()
