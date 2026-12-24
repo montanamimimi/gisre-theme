@@ -1,7 +1,9 @@
 <?php 
 
-require_once( get_template_directory() . "/includes/helpers.php" );
+require_once get_template_directory() . '/includes/helpers.php';
+require_once get_template_directory() . '/includes/tables/tables.php';
 require get_template_directory() . '/includes/search.php';
+
 
 use GisreTheme\Search;
 
