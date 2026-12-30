@@ -1,0 +1,9 @@
+form.options {
+    display: flex;
+    flex-direction: column;
+
+    &__item {
+        
+        padding-bottom: 8px;
+    }
+}

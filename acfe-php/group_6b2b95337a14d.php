@@ -21,7 +21,8 @@ acf_add_local_field_group(array(
 				'id' => '',
 			),
 			'choices' => array(
-				'mges' => 'Малые ГЭС',
+				'mges' => 'Малые ГЭС (Таблицы)',
+				'geodata' => 'геотермальный ресурсы (таблицы)',
 				'default' => 'Пусто',
 			),
 			'default_value' => false,
@@ -36,27 +37,6 @@ acf_add_local_field_group(array(
 			'save_options' => 0,
 			'allow_custom' => 0,
 			'search_placeholder' => '',
-		),
-		array(
-			'key' => 'field_6b2b970c42be5',
-			'label' => 'test',
-			'name' => 'test',
-			'aria-label' => '',
-			'type' => 'text',
-			'instructions' => '',
-			'required' => 0,
-			'conditional_logic' => 0,
-			'wrapper' => array(
-				'width' => '',
-				'class' => '',
-				'id' => '',
-			),
-			'default_value' => '',
-			'maxlength' => '',
-			'allow_in_bindings' => 0,
-			'placeholder' => '',
-			'prepend' => '',
-			'append' => '',
 		),
 	),
 	'location' => array(
@@ -85,7 +65,7 @@ acf_add_local_field_group(array(
 			0 => 'php',
 		),
 	),
-	'modified' => 1798018951,
+	'modified' => 1798610640,
 ));
 
 endif;

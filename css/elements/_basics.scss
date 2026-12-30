@@ -1,15 +1,4 @@
-/* Delete this part after */
-
-.redme {
-    background-color: red;
-}
-
-.greenme {
-    background-color: green;
-}
-
-
-/* till there */
+@use '../base' as *; 
 
 * {
     font-family: 'Source Sans Pro', sans-serif;
@@ -23,6 +12,11 @@ h1 {
     padding-bottom: 10px;
     padding-top: 10px;
     color: $neutral;
+
+
+    @media (max-width: $mediaMobile) {
+        font-size: 28px;
+    }    
 }
 
 h2 {
@@ -113,4 +107,12 @@ p {
             border-bottom: 1px solid $light;
         }
     }
+}
+
+.mb-2 {
+    margin-bottom: 20px;
+}
+
+.mt-2 {
+    margin-top: 20px;
 }

@@ -1,9 +1,10 @@
 <?php
 
-class GetMgesdata
+class GetMgesData
 {
     private $table = [];
     public array $data = [];
+    public array $options = [];
 
     public function __construct()
     {

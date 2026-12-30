@@ -1,3 +1,39 @@
+@use '../base' as *; 
+
+.page-hero {
+    background-color: $backgroundGreen;
+    background-position: center right;
+    background-repeat: no-repeat;
+    background-size: cover;    
+    
+    padding: 28px 0;  
+
+    
+    @media (max-width: $mediaMobile) {
+        background-position: bottom center;
+        background-size: contain;
+        
+    }
+
+    &__title {
+        color: $textDarkGreen;
+    }
+
+    &__container {
+        display: flex;
+        flex-direction: column;   
+        justify-content: center;     
+        min-height: 280px;
+        max-width: 50%;
+
+        @media (max-width: $mediaMobile) {
+            justify-content: flex-start;
+            min-height: 180px;
+            max-width: 100%;
+        }
+    }
+}
+
 .hero {
 
     min-height: 200px;
